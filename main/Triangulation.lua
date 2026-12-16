@@ -408,23 +408,6 @@ end
 
 
 
---[[function GetCenterPointOfPoints(points)
-    local pointsSum = {x = 0, y = 0}
-    for i = 1, #points do pointsSum.x = pointsSum.x + points[i].x; pointsSum.y = pointsSum.y + points[i].y end
-    return {x = pointsSum.x / #points, y = pointsSum.y / #points}
-end
-
-
-
-
-function CDT.SortPointsClockwise(points)
-    local centerPoint = GetCenterPointOfPoints(points)
-   pointsCenterPoint = centerPoint
-    table.sort(points, GetIsLess)
-    return points
-end--]]
-
-
 function CDT.MergeTables( ...)
 	local newtable = {}
 	local TableToMerge = {
@@ -487,19 +470,6 @@ function CDT.Sort(points)
 end
 
 
-
-		--[[for __,ConstriantedEdge in pairs(constraints) do
-		   for _,CurTriangle  in pairs(Triangles) do
-			 for i, CurEdge in pairs(CurTriangle) do
-				
-			if ConstriantedEdge and (CurEdge.p1 and CurEdge.p2) and CurEdge:ClostToSame(ConstriantedEdge) then
-					
-				 else
-					----Find Intersecting edges
-		  end
-	     end
-	end
-end--]]
 
 
 
