@@ -1,3 +1,5 @@
+--Legacy code
+
 local PolygonHandler = {}
 PolygonHandler.__index = PolygonHandler
 local Drawtriangle = require(script.DrawTriangle)
