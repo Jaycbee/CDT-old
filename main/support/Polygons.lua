@@ -1,4 +1,5 @@
---Legacy code
+--Contains Legacy code from when I used the tringulation algorithim for Roblox
+--Implements custom cache system for triangle parts to be re-used 
 
 local PolygonHandler = {}
 PolygonHandler.__index = PolygonHandler
