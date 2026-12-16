@@ -1,7 +1,9 @@
 
 --[[
-	This is my old code of a constrainted delaunay triangulation from circa 2019-2020 that is originally based on another old implemention in a different language.
-	unfortunately I don't quite remember what the original language was or the exact detials of the paper or resource utilized. Maybe I'll figure it out one day. 
+	This is my old code of a constrainted delaunay triangulation from circa 2019-2020. 
+	It was originally based on another old implemention in a different language. 
+	However, unfortunately I don't quite remember what the original language was 
+	or the exact detials of the paper or resource utilized. Maybe I'll figure it out one day. 
 --]]
 
 local CDT = {}
