@@ -1,4 +1,4 @@
---Legacy code
+--Contains Legacy code from when I used the tringulation algorithim for Roblox
 
 local Triangle = {}
 
